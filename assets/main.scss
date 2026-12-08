@@ -240,3 +240,32 @@ img {
 
 .post-header:not(:has(.post-title, .page-title)),
 .page-header:not(:has(.post-title, .page-title)) { display: none; }
+/* destellos ascendentes */
+.destellos{position:fixed;inset:0;pointer-events:none;z-index:9999;overflow:hidden}
+.destellos i{position:absolute;bottom:-12px;width:4px;height:4px;border-radius:50%;
+  background:rgba(200,230,255,.85);box-shadow:0 0 6px rgba(200,230,255,.6);
+  animation:subir linear infinite}
+@keyframes subir{
+  0%{transform:translateY(0) translateX(0);opacity:0}
+  12%{opacity:1} 88%{opacity:1}
+  100%{transform:translateY(-110vh) translateX(18px);opacity:0}
+}
+.destellos i:nth-child(1){left:4%;animation-duration:13s;animation-delay:0s}
+.destellos i:nth-child(2){left:11%;width:3px;height:3px;animation-duration:17s;animation-delay:-3s}
+.destellos i:nth-child(3){left:18%;animation-duration:11s;animation-delay:-6s}
+.destellos i:nth-child(4){left:25%;width:5px;height:5px;animation-duration:19s;animation-delay:-2s}
+.destellos i:nth-child(5){left:32%;animation-duration:14s;animation-delay:-8s}
+.destellos i:nth-child(6){left:39%;width:3px;height:3px;animation-duration:16s;animation-delay:-4s}
+.destellos i:nth-child(7){left:46%;animation-duration:12s;animation-delay:-1s}
+.destellos i:nth-child(8){left:53%;width:5px;height:5px;animation-duration:18s;animation-delay:-7s}
+.destellos i:nth-child(9){left:60%;animation-duration:15s;animation-delay:-5s}
+.destellos i:nth-child(10){left:67%;width:3px;height:3px;animation-duration:13s;animation-delay:-9s}
+.destellos i:nth-child(11){left:74%;animation-duration:17s;animation-delay:-3s}
+.destellos i:nth-child(12){left:81%;width:4px;height:4px;animation-duration:11s;animation-delay:-6s}
+.destellos i:nth-child(13){left:88%;animation-duration:16s;animation-delay:-2s}
+.destellos i:nth-child(14){left:95%;width:3px;height:3px;animation-duration:14s;animation-delay:-8s}
+.destellos i:nth-child(15){left:7%;animation-duration:18s;animation-delay:-10s}
+.destellos i:nth-child(16){left:22%;width:5px;height:5px;animation-duration:12s;animation-delay:-4s}
+.destellos i:nth-child(17){left:49%;animation-duration:15s;animation-delay:-11s}
+.destellos i:nth-child(18){left:77%;width:3px;height:3px;animation-duration:13s;animation-delay:-5s}
+@media (prefers-reduced-motion:reduce){.destellos{display:none}}
