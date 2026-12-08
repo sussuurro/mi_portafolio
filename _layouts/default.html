@@ -1,0 +1,22 @@
+---
+layout: none
+---
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'es' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+</head>
+<body>
+  {{ content }}
+  <script>
+    var d=document.createElement('div');
+    d.className='destellos';
+    d.setAttribute('aria-hidden','true');
+    for(var i=0;i<18;i++){d.appendChild(document.createElement('i'));}
+    document.body.appendChild(d);
+  </script>
+</body>
+</html>
