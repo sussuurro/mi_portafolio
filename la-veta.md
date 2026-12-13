@@ -1,7 +1,11 @@
 ---
-layout: page
-title: "Nombre del Proyecto"
-permalink: /proyectos/nombre-del-proyecto/
+layout: proyecto
+title: "La Veta"
+permalink: /proyectos/la-veta/
+rol: "Investigación curatorial invitada"
+lugar: "MAPA, Universidad de Chile"
+fechas: "2025 – 2026, Santiago"
+color_acento: "#7a5c3e"
 ---
 
 # Nombre del Proyecto
