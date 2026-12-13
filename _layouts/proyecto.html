@@ -1,1 +1,17 @@
-
+---
+layout: default
+---
+<article class="proyecto" style="--acento: {{ page.color_acento | default: '#c946a0' }};">
+  <header class="proyecto-portada" {% if page.imagen %}style="background-image:url('{{ page.imagen | relative_url }}');"{% else %}style="background:linear-gradient(135deg, var(--acento), #14100f);"{% endif %}>
+    <div class="proyecto-velo"></div>
+    <div class="proyecto-meta">
+      <h1 class="proyecto-titulo" data-t="{{ page.title }}">{{ page.title }}</h1>
+      {% if page.rol %}<p class="proyecto-rol">{{ page.rol }}</p>{% endif %}
+      {% if page.lugar or page.fechas %}<p class="proyecto-datos">{{ page.lugar }}{% if page.lugar and page.fechas %} · {% endif %}{{ page.fechas }}</p>{% endif %}
+    </div>
+  </header>
+  <div class="proyecto-cuerpo">
+    {{ content }}
+  </div>
+  <a class="proyecto-volver" href="{{ '/proyectos/' | relative_url }}">← Volver a proyectos</a>
+</article>
